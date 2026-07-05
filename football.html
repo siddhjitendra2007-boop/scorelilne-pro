@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Follow live football scores, fixtures, standings and top stories with SCORELINE PRO’s football dashboard.">
+    <meta name="keywords" content="football live scores, football fixtures, football standings, football highlights, SCORELINE PRO">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Football Live Scores & Fixtures | SCORELINE PRO">
+    <meta property="og:description" content="Live football scores, fixtures, standings and latest football stories in one place.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://scorelinepro.com/football.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://scorelinepro.com/football.html">
+    <title>Football Live Scores & Fixtures | SCORELINE PRO</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo"><img src="images/logo.jpeg" alt="SCORELINE PRO logo" width="48" height="48" loading="eager" decoding="async" /><span>SCORELINE PRO</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="football.html" class="active">Football</a></li>
+                <li><a href="cricket.html">Cricket</a></li>
+                <li><a href="match-highlights.html">Highlights</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="sports-hero football-hero">
+        <div class="sports-hero-content">
+            <p class="hero-badge">Live football feed</p>
+            <h1>Football Score</h1>
+            <p>Explore live matches, today’s fixtures, upcoming games, standings, top players, latest news and highlight links in one smooth dashboard.</p>
+            <div class="hero-stats">
+                <div><strong id="liveMatchesCount">0</strong><span>Live</span></div>
+                <div><strong>24/7</strong><span>Coverage</span></div>
+                <div><strong>Top Leagues</strong><span>Premier League & more</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="football-page sports-page">
+        <div class="football-menu">
+            <a href="football.html" class="active">⚽ Matches</a>
+            <a href="standings.html">🏆 Standings</a>
+            <a href="teams.html">👥 Teams</a>
+            <a href="topscorers.html">🥇 Top Scorers</a>
+        </div>
+
+        <div class="control-card">
+            <div class="control-group">
+                <label for="league">Select Competition</label>
+                <select id="league">
+                    <option value="1" selected>FIFA World Cup</option>
+                    <option value="39">Premier League</option>
+                    <option value="140">La Liga</option>
+                    <option value="135">Serie A</option>
+                    <option value="78">Bundesliga</option>
+                    <option value="61">Ligue 1</option>
+                    <option value="2">UEFA Champions League</option>
+                    <option value="3">UEFA Europa League</option>
+                </select>
+            </div>
+            <div class="control-group">
+                <label>Match Type</label>
+                <div class="filters">
+                    <button class="filter-btn active" data-type="live">🔴 Live</button>
+                    <button class="filter-btn" data-type="today">📅 Today</button>
+                    <button class="filter-btn" data-type="upcoming">⏭ Upcoming</button>
+                </div>
+            </div>
+        </div>
+
+        <section class="featured-match">
+            <div class="section-title">
+                <h2>📺 Match Feed</h2>
+                <span class="section-note">Click any card for full details</span>
+            </div>
+            <div id="football-slider" class="slider">Refreshing live football fixtures…</div>
+        </section>
+
+        <section class="featured-match">
+            <div class="section-title">
+                <h2>📰 Latest Football News</h2>
+                <a href="footballnews.html">View All News →</a>
+            </div>
+            <div id="football-news-list" class="news-grid"></div>
+        </section>
+    </section>
+
+    <script src="js/feed-utils.js"></script>
+    <script src="js/football.js"></script>
+    <script src="js/standings.js"></script>
+    <script src="js/topscorers.js"></script>
+</body>
+</html>

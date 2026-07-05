@@ -1,0 +1,33 @@
+/* ===========================
+Animations
+=========================== */
+
+.slider{
+    scroll-behavior:smooth;
+}
+
+.match-card{
+    transition:transform .3s;
+}
+
+.match-card:hover{
+    transform:translateY(-8px);
+}
+
+.hero{
+    animation:fadeHero 1.2s ease;
+}
+
+@keyframes fadeHero{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}

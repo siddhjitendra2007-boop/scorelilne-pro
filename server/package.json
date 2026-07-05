@@ -1,0 +1,13 @@
+{
+  "name": "scoreline-pro-proxy",
+  "version": "0.1.0",
+  "description": "Small proxy for fetching RSS/JSON feeds for SCORELINE PRO during local development",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^2.6.7"
+  }
+}

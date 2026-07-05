@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="SCORELINE PRO delivers live football and cricket scores, fixtures, standings, match highlights and breaking sports news in one polished experience.">
+<meta name="keywords" content="football live scores, cricket live scores, sports news, match highlights, standings, football fixtures, cricket fixtures, SCORELINE PRO">
+<meta name="author" content="SCORELINE PRO">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0f172a">
+<meta property="og:title" content="SCORELINE PRO | Live Football & Cricket Scores">
+<meta property="og:description" content="Follow live football and cricket scores, standings, highlights and sports news with SCORELINE PRO.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://scorelinepro.com/">
+<meta property="og:image" content="images/logo.jpeg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SCORELINE PRO | Live Football & Cricket Scores">
+<meta name="twitter:description" content="Live scores, fixtures, standings and sports news from football and cricket in one place.">
+<meta name="twitter:image" content="images/logo.jpeg">
+<link rel="canonical" href="https://scorelinepro.com/">
+<link rel="icon" href="images/logo.jpeg" type="image/jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "SCORELINE PRO",
+  "url": "https://scorelinepro.com/",
+  "description": "Live football and cricket scores, fixtures, standings, match highlights and sports news."
+}
+</script>
+
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo"><img src="images/logo.jpeg" alt="SCORELINE PRO logo" width="48" height="48" loading="eager" decoding="async" /><span>SCORELINE PRO</span></div>
+            <ul class="nav-links">
+                <li><a href="#home" data-i18n="navHome">Home</a></li>
+                <li><a href="#live" data-i18n="navLive">Live</a></li>
+                <li><a href="cricket.html" data-i18n="navCricket">Cricket</a></li>
+                <li><a href="football.html" data-i18n="navFootball">Football</a></li>
+                <li><a href="#news" data-i18n="navNews">News</a></li>
+                <li><a href="#schedule" data-i18n="navSchedule">Schedule</a></li>
+                <li><a href="match-highlights.html" data-i18n="navHighlights">Highlights</a></li>
+            </ul>
+            <div class="navbar-actions">
+                <div class="search-wrapper">
+                    <input type="text" id="global-search" data-i18n-placeholder="searchPlaceholder" placeholder="Search football, cricket, news or standings...">
+                    <button id="search-btn" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                </div>
+                <div class="language-switcher">
+                    <select id="language-select" aria-label="Language">
+                        <option value="en">English</option>
+                        <option value="ar">العربية</option>
+                    </select>
+                </div>
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">🌙</button>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero-banner" id="home">
+        <div class="hero-copy">
+            <p class="hero-badge" data-i18n="heroBadge">Live sports hub</p>
+            <h1 data-i18n="heroTitle">Live scores, breaking news and match energy in one place.</h1>
+            <p data-i18n="heroText">Follow football, cricket, highlights and standings through a polished, real-time experience that feels like your own sports command center.</p>
+            <div class="hero-actions">
+                <a href="football.html" class="hero-btn hero-btn-secondary" data-i18n="heroBtnPrimary">Explore Football</a>
+                <a href="cricket.html" class="hero-btn hero-btn-secondary" data-i18n="heroBtnSecondary">Explore Cricket</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-pill"><strong>150+</strong><span data-i18n="statLive">Live matches</span></div>
+                <div class="stat-pill"><strong>24/7</strong><span data-i18n="statCoverage">Coverage</span></div>
+                <div class="stat-pill"><strong>80+</strong><span data-i18n="statLeagues">Leagues</span></div>
+            </div>
+        </div>
+        <div class="hero-panel">
+            <div class="hero-card searchable-card">
+                <p class="pill" data-i18n="panelLive">Live now</p>
+                <h3 data-i18n="panelFootballTitle">Football spotlight</h3>
+                <p data-i18n="panelFootballText">Catch the latest action, upcoming fixtures and match highlights in one view.</p>
+                <a href="football.html" class="text-link" data-i18n="panelCta">Open dashboard →</a>
+            </div>
+            <div class="hero-card searchable-card">
+                <p class="pill" data-i18n="panelCricket">Cricket update</p>
+                <h3 data-i18n="panelCricketTitle">Cricket center</h3>
+                <p data-i18n="panelCricketText">Stay close to the latest scores, match previews and team stories.</p>
+                <a href="cricket.html" class="text-link" data-i18n="panelCta2">Visit cricket page →</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="sports-grid" id="live">
+        <article class="feature-card searchable-card">
+            <div class="feature-icon">⚽</div>
+            <h3 data-i18n="featureFootballTitle">Football feed</h3>
+            <p data-i18n="featureFootballText">Live fixtures, standings and top stories from the top competitions.</p>
+            <a href="football.html" class="text-link" data-i18n="featureFootballLink">Go to football →</a>
+        </article>
+        <article class="feature-card searchable-card">
+            <div class="feature-icon">🏏</div>
+            <h3 data-i18n="featureCricketTitle">Cricket hub</h3>
+            <p data-i18n="featureCricketText">Fast updates, match schedules and rich cricket content across the page.</p>
+            <a href="cricket.html" class="text-link" data-i18n="featureCricketLink">Go to cricket →</a>
+        </article>
+        <article class="feature-card searchable-card">
+            <div class="feature-icon">🎥</div>
+            <h3 data-i18n="featureHighlightsTitle">Highlights</h3>
+            <p data-i18n="featureHighlightsText">Watch the best moments with quick links to match and tournament highlights.</p>
+            <a href="match-highlights.html" class="text-link" data-i18n="featureHighlightsLink">See highlights →</a>
+        </article>
+    </section>
+
+    <section class="content-section">
+        <div class="section-title">
+            <h2 data-i18n="headlinesTitle">Top headlines</h2>
+            <a href="news.html" data-i18n="viewAll">View all →</a>
+        </div>
+        <div class="headline-list">
+            <div class="headline-item searchable-card">
+                <h3 data-i18n="headlineOneTitle">Refreshing live sports headlines…</h3>
+                <span data-i18n="headlineOneMeta">Live updates are loading now</span>
+            </div>
+            <div class="headline-item searchable-card">
+                <h3 data-i18n="headlineTwoTitle">Refreshing live sports headlines…</h3>
+                <span data-i18n="headlineTwoMeta">Live updates are loading now</span>
+            </div>
+            <div class="headline-item searchable-card">
+                <h3 data-i18n="headlineThreeTitle">Refreshing live sports headlines…</h3>
+                <span data-i18n="headlineThreeMeta">Live updates are loading now</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section" id="news">
+        <div class="section-title">
+            <h2 data-i18n="newsTitle">Featured news</h2>
+            <a href="news.html" data-i18n="viewAllNews">View all news →</a>
+        </div>
+        <div class="news-grid">
+            <article class="main-news searchable-card">
+                <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=1200&q=80" alt="Football stadium" width="1200" height="800" loading="lazy" decoding="async">
+                <div class="news-content">
+                    <span class="news-tag" data-i18n="newsTag">Breaking</span>
+                    <h3 data-i18n="mainNewsTitle">Refreshing featured sports story…</h3>
+                    <p data-i18n="mainNewsText">The latest live sports update is loading now.</p>
+                    <a href="football.html" data-i18n="readMore">Read more →</a>
+                </div>
+            </article>
+            <div class="side-news">
+                <article class="small-news searchable-card">
+                    <img src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=800&q=80" alt="Cricket action" width="800" height="600" loading="lazy" decoding="async">
+                    <div>
+                        <span data-i18n="smallNewsTag">Cricket</span>
+                        <h4 data-i18n="smallNewsTitle">Refreshing related update…</h4>
+                    </div>
+                </article>
+                <article class="small-news searchable-card">
+                    <img src="https://images.unsplash.com/photo-1547347298-4074fc3086f0?auto=format&fit=crop&w=800&q=80" alt="Match highlights" width="800" height="600" loading="lazy" decoding="async">
+                    <div>
+                        <span data-i18n="smallNewsTag2">Highlights</span>
+                        <h4 data-i18n="smallNewsTitle2">Refreshing related update…</h4>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section" id="schedule">
+        <div class="section-title">
+            <h2 data-i18n="scheduleTitle">Upcoming matches</h2>
+            <a href="football.html" data-i18n="scheduleLink">See all matches →</a>
+        </div>
+        <div class="upcoming-grid">
+            <div class="upcoming-card searchable-card">
+                <span class="match-date" data-i18n="matchDateOne">Refreshing fixture…</span>
+                <div class="teams"><h3>Live</h3><span>VS</span><h3>fixture</h3></div>
+                <p data-i18n="matchVenueOne">Live match data is loading now</p>
+                <button data-i18n="matchButtonOne">View fixture</button>
+            </div>
+            <div class="upcoming-card searchable-card">
+                <span class="match-date" data-i18n="matchDateTwo">Refreshing fixture…</span>
+                <div class="teams"><h3>Live</h3><span>VS</span><h3>fixture</h3></div>
+                <p data-i18n="matchVenueTwo">Live match data is loading now</p>
+                <button data-i18n="matchButtonTwo">View fixture</button>
+            </div>
+            <div class="upcoming-card searchable-card">
+                <span class="match-date" data-i18n="matchDateThree">Refreshing fixture…</span>
+                <div class="teams"><h3>Live</h3><span>VS</span><h3>fixture</h3></div>
+                <p data-i18n="matchVenueThree">Live match data is loading now</p>
+                <button data-i18n="matchButtonThree">View fixture</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section language-section">
+        <div class="language-card">
+            <h2 data-i18n="languageTitle">Choose your language</h2>
+            <p data-i18n="languageText">Switch between English and Arabic instantly to enjoy a more personal sports experience.</p>
+            <p class="search-status" id="search-status" data-i18n="searchHint">Search for football, cricket, headlines or match updates.</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <div>
+                <h3>SCORELINE PRO</h3>
+                <p data-i18n="footerText">Your daily destination for live scores, sports news and match updates.</p>
+            </div>
+            <div>
+                <h3 data-i18n="footerLinks">Quick links</h3>
+                <a href="index.html" data-i18n="footerHome">Home</a>
+                <a href="football.html" data-i18n="footerFootball">Football</a>
+                <a href="cricket.html" data-i18n="footerCricket">Cricket</a>
+                <a href="news.html" data-i18n="footerNews">News</a>
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="terms.html">Terms</a>
+            </div>
+            <div>
+                <h3>Follow us</h3>
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                <a href="https://x.com/" target="_blank" rel="noopener noreferrer"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://youtube.com/@geopolitics_45?si=Gtb5KjFTE-UOLte2" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright">© 2026 SCORELINE PRO. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/feed-utils.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/slider.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/homepage.js"></script>
+    <script src="js/cricket.js"></script>
+    <script src="js/news.js"></script>
+    <script src="js/standings.js"></script>
+    <a href="football.html" class="live-float">
+
+🔴 LIVE
+
+</a>
+<button id="topBtn">
+
+⬆
+
+</button>
+</body>
+</html>

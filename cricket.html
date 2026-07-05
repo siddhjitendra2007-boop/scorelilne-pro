@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Stay updated with live cricket scores, schedules, points tables, teams and player insights on SCORELINE PRO.">
+<meta name="keywords" content="cricket live scores, cricket schedules, cricket points table, cricket teams, cricket highlights, SCORELINE PRO">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Cricket Live Scores & Schedules | SCORELINE PRO">
+<meta property="og:description" content="Live cricket scores, schedules and latest match updates from major tournaments.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://scorelinepro.com/cricket.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://scorelinepro.com/cricket.html">
+<title>Cricket Live Scores & Schedules | SCORELINE PRO</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+<img src="images/logo.jpeg" alt="SCORELINE PRO logo" width="48" height="48" loading="eager" decoding="async" />
+<span>SCORELINE PRO</span>
+</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="football.html">Football</a></li>
+
+<li><a href="cricket.html" class="active">Cricket</a></li>
+
+<li><a href="index.html#news">News</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="sports-hero cricket-hero">
+    <div class="sports-hero-content">
+        <p class="hero-badge">Live cricket feed</p>
+        <h1>Cricket Score</h1>
+        <p>Stay updated with live scores, schedules, points tables, teams and top performances from major tournaments.</p>
+        <div class="hero-stats">
+            <div>
+                <strong>50+</strong>
+                <span>Live matches</span>
+            </div>
+            <div>
+                <strong>24/7</strong>
+                <span>Coverage</span>
+            </div>
+            <div>
+                <strong>Big Tournaments</strong>
+                <span>IPL, World Cup & more</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="football-page sports-page highlights-page">
+
+<h1>🏏 Cricket Score</h1>
+
+<p>
+
+Live cricket scores, schedules, points table, teams and player statistics.
+
+</p>
+
+<div class="football-menu">
+
+<a href="cricket.html" class="active">
+
+🏏 Matches
+
+</a>
+
+<a href="cricketpoints.html">
+
+🏆 Points Table
+
+</a>
+
+<a href="cricketteams.html">
+
+👥 Teams
+
+</a>
+
+<a href="crickettopplayers.html">
+
+🥇 Top Players
+
+</a>
+
+</div>
+
+<hr>
+
+<h2>Select Tournament</h2>
+
+<select id="series">
+
+<option>IPL 2026</option>
+
+<option>ICC T20 World Cup</option>
+
+<option>ICC Champions Trophy</option>
+
+<option>Asia Cup</option>
+
+<option>PSL</option>
+
+<option>BBL</option>
+
+</select>
+
+<br><br>
+
+<div class="filters">
+
+<button class="filter-btn active" data-filter="today">
+
+🔴 Live
+
+</button>
+
+<button class="filter-btn" data-filter="today">
+
+📅 Today
+
+</button>
+
+<button class="filter-btn" data-filter="upcoming">
+
+⏭ Upcoming
+
+</button>
+
+</div>
+
+<section class="featured-match">
+
+<h2>⭐ Match of the Day</h2>
+
+<div class="highlight-spotlight">
+
+<div>
+
+<span class="highlight-card-badge">Trending Now</span>
+
+<h3>Latest cricket action and key highlights from the biggest tournaments.</h3>
+
+<p>Stay updated with live matches, standout performances and recent results.</p>
+
+</div>
+
+<div class="spotlight-stats">
+
+<div><strong id="liveCount">0</strong><span>Live</span></div>
+
+<div><strong>24/7</strong><span>Updates</span></div>
+
+</div>
+
+</div>
+
+<div id="featured-cricket-match" style="margin-top:20px;">
+
+Refreshing featured cricket match…
+
+</div>
+
+</section>
+
+<div id="cricket-slider" class="slider">
+
+Refreshing live cricket matches…
+
+</div>
+
+<section class="football-news">
+
+<div class="section-title">
+
+<h2>📰 Cricket News</h2>
+
+</div>
+
+<div id="cricket-news-preview">
+
+Refreshing cricket news…
+
+</div>
+
+</section>
+
+</section>
+
+<script src="js/feed-utils.js"></script>
+<script src="js/cricket.js"></script>
+
+</body>
+
+</html>

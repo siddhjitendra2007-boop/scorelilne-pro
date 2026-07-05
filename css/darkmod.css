@@ -1,0 +1,38 @@
+body.dark{
+    background:#0f172a;
+    color:#fff;
+}
+
+body.dark .navbar{
+    background:#020617 !important;
+}
+
+body.dark section{
+    background:#0f172a;
+}
+
+body.dark .match-card,
+body.dark .news-card,
+body.dark .player-card,
+body.dark .stat-box,
+body.dark .featured-match,
+body.dark .sports-slider,
+body.dark .headline-card{
+    background:#1e293b !important;
+    color:white !important;
+}
+
+body.dark h1,
+body.dark h2,
+body.dark h3,
+body.dark h4,
+body.dark h5,
+body.dark p,
+body.dark span,
+body.dark a{
+    color:white !important;
+}
+
+body.dark footer{
+    background:#020617 !important;
+}

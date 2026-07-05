@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Live Match Highlights | SCORELINE PRO</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo"><img src="images/logo.jpeg" alt="SCORELINE PRO logo" /><span>SCORELINE PRO</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="match.html">Matches</a></li>
+            <li><a href="football.html">Football</a></li>
+            <li><a href="cricket.html">Cricket</a></li>
+            <li><a href="match-highlights.html">Highlights</a></li>
+        </ul>
+        <div class="search-box">
+            <input type="text" placeholder="Search matches">
+            <button><i class="fas fa-search"></i></button>
+        </div>
+    </header>
+
+    <section class="highlights-hero">
+        <div class="highlights-hero-content">
+            <p class="hero-badge">Live Sports Feed</p>
+            <h1>Watch the biggest match highlights from football, FIFA and cricket.</h1>
+            <p>Browse real-time match cards, latest highlight links and fresh updates from popular sports events around the world.</p>
+            <div class="hero-stats">
+                <div>
+                    <strong id="liveCount">0</strong>
+                    <span>Live Cards</span>
+                </div>
+                <div>
+                    <strong>24/7</strong>
+                    <span>Updates</span>
+                </div>
+                <div>
+                    <strong>100+</strong>
+                    <span>Matches</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="highlights-section">
+        <div class="section-header">
+            <div>
+                <p class="section-label">Trending Now</p>
+                <h2>Latest Match Highlights</h2>
+            </div>
+            <div class="highlight-filters" role="tablist" aria-label="Highlight filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="football">Football</button>
+                <button class="filter-btn" data-filter="cricket">Cricket</button>
+            </div>
+        </div>
+
+        <div id="matchesGrid" class="highlight-grid"></div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2026 SCORELINE PRO. Real-time highlights for football and cricket fans.</p>
+    </footer>
+
+    <script src="js/feed-utils.js"></script>
+    <script src="js/highlights.js"></script>
+</body>
+</html>
